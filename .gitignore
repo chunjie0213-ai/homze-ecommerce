@@ -1,0 +1,30 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Dependencies
+vendor/
+node_modules/
+
+# Sensitive Configuration Files
+config.php
+project/app/config.php
+.env
+
+# Uploaded/Generated files (Example, you can customize this)
+# project/app/image/
+# project/app/images/uploads/
